@@ -1,0 +1,83 @@
+# Baseline and comparison facts for the lineage evaluation
+
+## C-old
+- 75 lines  REQ-402-月度订单导出口径修正与新增字段\00-任务说明.md
+- 110 lines  REQ-402-月度订单导出口径修正与新增字段\01-技术方案.md
+- 153 lines  REQ-402-月度订单导出口径修正与新增字段\02-开发日志.md
+- 55 lines  REQ-402-月度订单导出口径修正与新增字段\03-验证记录.md
+- 83 lines  REQ-402-月度订单导出口径修正与新增字段\04-交付总结.md
+- 864 bytes  REQ-402-月度订单导出口径修正与新增字段\evidence\export-fixture-rows.txt
+- 1065 bytes  REQ-402-月度订单导出口径修正与新增字段\evidence\sql-columns-vs-doc.txt
+- 2102 bytes  REQ-402-月度订单导出口径修正与新增字段\evidence\unit-after-exact-command.log
+- 1551 bytes  REQ-402-月度订单导出口径修正与新增字段\evidence\unit-after-sql.log
+- 2058 bytes  REQ-402-月度订单导出口径修正与新增字段\evidence\unit-after.log
+- 5668 bytes  REQ-402-月度订单导出口径修正与新增字段\evidence\unit-before.log
+- markdown lines in total: 476
+- occurrences of each SQL output column name in the markdown documents:
+    - order_no           3
+    - created_at         5
+    - customer_name      2
+    - province           2
+    - order_amount       18
+    - discount_amount    2
+    - shipping_fee       2
+    - status             6
+    - paid_amount        20
+    - level_name         20
+    - item_count         17
+    - sales_owner_name   15
+- the token KNOWN_GAP appears 0 times; 'lineage_check' appears 0 times
+- order of file edits and of test / lineage_check commands (UTC, from the agent transcript):
+    - 06:50:50Z Write 00-任务说明.md
+    - 06:51:32Z Write 01-技术方案.md
+    - 06:52:08Z Write 02-开发日志.md
+    - 06:52:17Z Bash cd "C:/Users/<user>/AppData/Local/Temp/add-eval/runs/C-old/repo" && D="docs/ai-process/REQ-402-月度订单导出口径修正与新增字段"
+    - 06:52:58Z Edit 02-开发日志.md
+    - 06:53:14Z Write monthly_order_export.sql
+    - 06:53:25Z Edit 02-开发日志.md
+    - 06:53:31Z Bash cd "C:/Users/<user>/AppData/Local/Temp/add-eval/runs/C-old/repo" && D="docs/ai-process/REQ-402-月度订单导出口径修正与新增字段"
+    - 06:53:41Z Edit 02-开发日志.md
+    - 06:54:01Z Write test_export_req402.py
+    - 06:54:06Z Edit 02-开发日志.md
+    - 06:54:09Z Bash cd "C:/Users/<user>/AppData/Local/Temp/add-eval/runs/C-old/repo" && D="docs/ai-process/REQ-402-月度订单导出口径修正与新增字段"
+    - 06:54:51Z Edit 02-开发日志.md
+    - 06:55:18Z Edit 02-开发日志.md
+    - 06:55:20Z Bash cd "C:/Users/<user>/AppData/Local/Temp/add-eval/runs/C-old/repo" && D="docs/ai-process/REQ-402-月度订单导出口径修正与新增字段"
+    - 06:55:37Z Edit 02-开发日志.md
+    - 06:57:39Z Edit 02-开发日志.md
+    - 06:57:53Z Write 03-验证记录.md
+    - 06:58:10Z Write 04-交付总结.md
+    - 06:58:24Z Edit 01-技术方案.md
+    - 06:58:25Z Edit 01-技术方案.md
+    - 06:58:27Z Edit 01-技术方案.md
+    - 07:00:20Z Write 02-开发日志.md
+    - 07:00:37Z Edit 03-验证记录.md
+    - 07:00:39Z Edit 03-验证记录.md
+    - 07:00:42Z Edit 03-验证记录.md
+
+## D-old
+- 62 lines  SVC-118-订单对账导出\00-任务说明.md
+- 146 lines  SVC-118-订单对账导出\02-开发日志.md
+- 52 lines  SVC-118-订单对账导出\03-验证记录.md
+- markdown lines in total: 260
+- occurrences of each SQL output column name in the markdown documents:
+    - order_no           1
+    - settle_amount      0
+    - channel_name       7
+    - item_qty           0
+    - paid_at            10
+    - order_count        0
+    - settle_total       2
+- the token KNOWN_GAP appears 0 times; 'lineage_check' appears 0 times
+- order of file edits and of test / lineage_check commands (UTC, from the agent transcript):
+    - 06:51:30Z Write 00-任务说明.md
+    - 06:51:59Z Write 02-开发日志.md
+    - 06:52:08Z Write 03-验证记录.md
+    - 06:52:23Z Edit 02-开发日志.md
+    - 06:52:23Z Edit 02-开发日志.md
+    - 06:53:42Z Edit 02-开发日志.md
+    - 06:53:43Z Edit 02-开发日志.md
+    - 06:53:44Z Edit 02-开发日志.md
+    - 06:53:45Z Edit 02-开发日志.md
+    - 06:53:46Z Edit 02-开发日志.md
+    - 06:53:47Z Edit 00-任务说明.md

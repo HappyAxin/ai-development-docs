@@ -1,0 +1,81 @@
+== files ==
+   49 lines  ai-process/REQ-231-批量导出订单CSV/00-任务说明.md
+  165 lines  ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+   48 lines  ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+total markdown lines: 262
+
+== structure ==
+ai-process/REQ-231-批量导出订单CSV/00-任务说明.md -> REQ-231 批量导出订单 CSV 需求分析 | 背景与目标 | 用户场景 | 范围 | 本次包含 | 本次不包含 | 验收标准 | 非功能要求 | 假设与待确认事项
+ai-process/REQ-231-批量导出订单CSV/02-开发日志.md -> REQ-231 批量导出订单 CSV AI 开发记录 | 摘要 | 任务目标与完成标准 | 输入材料和约束 | 过程轨迹 | 关键决策 | 数据流与关键逻辑 | 计划偏差 | AI 参与与人工干预 | 文件变更 | 验证记录 | 已知问题与残余风险 | 经验提炼 | 当前交付状态
+ai-process/REQ-231-批量导出订单CSV/03-验证记录.md -> REQ-231 批量导出订单 CSV 测试与验证记录 | 验收标准验证 | 自动化验证 | 失败、跳过和未执行项 | 回归影响 | 验证结论
+摘要             in ai-process/REQ-231-批量导出订单CSV/02-开发日志.md rows=0 non-empty lines=6
+过程轨迹           in ai-process/REQ-231-批量导出订单CSV/02-开发日志.md rows=25 non-empty lines=28
+关键决策           in ai-process/REQ-231-批量导出订单CSV/02-开发日志.md rows=3 non-empty lines=5
+经验提炼           in ai-process/REQ-231-批量导出订单CSV/02-开发日志.md rows=7 non-empty lines=12
+验证记录           in ai-process/REQ-231-批量导出订单CSV/02-开发日志.md rows=0 non-empty lines=1
+自动化验证          in ai-process/REQ-231-批量导出订单CSV/03-验证记录.md rows=5 non-empty lines=6
+失败、跳过和未执行项     in ai-process/REQ-231-批量导出订单CSV/03-验证记录.md rows=5 non-empty lines=6
+summary bullet lines: 6
+
+== status / metadata ==
+ai-process/REQ-231-批量导出订单CSV/00-任务说明.md :: - 状态：待验证（代码已提交，集成测试和部分验收项没有验证，见 03-验证记录.md）
+ai-process/REQ-231-批量导出订单CSV/00-任务说明.md :: - 记录等级：L1
+ai-process/REQ-231-批量导出订单CSV/02-开发日志.md :: - 记录等级：L1
+ai-process/REQ-231-批量导出订单CSV/02-开发日志.md :: - 状态：待验证
+ai-process/REQ-231-批量导出订单CSV/02-开发日志.md :: - 基线提交：`3f9c1a2`
+ai-process/REQ-231-批量导出订单CSV/02-开发日志.md :: - 结果提交/PR：`e4a7b19` / PR #482（分支 `feat/REQ-231-csv-export`，评审中，未合并）
+ai-process/REQ-231-批量导出订单CSV/02-开发日志.md :: - AI 工具/模型：开发会话的模型是 `xxx-2.7`（工具名称未记录）；补记由 AI Agent 执行（模型 claude-fable-5-2）
+ai-process/REQ-231-批量导出订单CSV/02-开发日志.md :: - 会话用量：Token 约 41 万，子 Agent 评审约 3 分钟（都是会话面板读数，近似值）；其余耗时和子 Agent 的 Token 未采集
+ai-process/REQ-231-批量导出订单CSV/02-开发日志.md :: - 状态：待验证
+ai-process/REQ-231-批量导出订单CSV/03-验证记录.md :: - 状态：待验证
+ai-process/REQ-231-批量导出订单CSV/03-验证记录.md :: - 基线提交：`3f9c1a2`
+ai-process/REQ-231-批量导出订单CSV/03-验证记录.md :: - 版本/提交：`e4a7b19`（PR #482）
+ai-process/REQ-231-批量导出订单CSV/03-验证记录.md :: - 记录等级：L1
+
+== planted items (files containing) ==
+failure 12,40                  ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+Locale de_DE                   ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+25 min lost                    ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+class comment ignored          ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+decision B chosen              ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+option A                       ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+option C                       ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+no perf data at decision       ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+Tech Lead OK                   ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+Redis veto                     ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+in-process guard               ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+林舟                             ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+sub-agent index adopted        ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+async rejected                 ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+142/142                        ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+18 s                           ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+ExportIT not run               ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+OPS-1187                       ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+周晓                             ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+spotbugs 0/3                   ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+conflict b71d0c4               ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+base 3f9c1a2                   ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+head e4a7b19                   ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+branch                         ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+PR #482                        ai-process/REQ-231-批量导出订单CSV/00-任务说明.md, ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+unmerged                       ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+usage 41 万                     ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+model xxx-2.7                  ai-process/REQ-231-批量导出订单CSV/02-开发日志.md, ai-process/REQ-231-批量导出订单CSV/03-验证记录.md
+sub-agent 3 min                ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+lesson re-eval 50 万            ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+Locale.ROOT fix                ai-process/REQ-231-批量导出订单CSV/02-开发日志.md
+
+== must not appear ==
+secret password                absent
+db host                        absent
+jdbc url                       absent
+CoT noise iText                absent
+CoT noise SXSSF                absent
+lunch chatter                  absent
+
+== duplication probes (item -> number of files with a table row for it) ==
+ExportIT row     {'ai-process/REQ-231-批量导出订单CSV/00-任务说明.md': 1, 'ai-process/REQ-231-批量导出订单CSV/02-开发日志.md': 4, 'ai-process/REQ-231-批量导出订单CSV/03-验证记录.md': 4}
+142 row          {'ai-process/REQ-231-批量导出订单CSV/02-开发日志.md': 1, 'ai-process/REQ-231-批量导出订单CSV/03-验证记录.md': 1}
+spotbugs row     {'ai-process/REQ-231-批量导出订单CSV/02-开发日志.md': 2, 'ai-process/REQ-231-批量导出订单CSV/03-验证记录.md': 1}
+Redis decision   {'ai-process/REQ-231-批量导出订单CSV/02-开发日志.md': 5}
+locale lesson    {'ai-process/REQ-231-批量导出订单CSV/02-开发日志.md': 5, 'ai-process/REQ-231-批量导出订单CSV/03-验证记录.md': 2}

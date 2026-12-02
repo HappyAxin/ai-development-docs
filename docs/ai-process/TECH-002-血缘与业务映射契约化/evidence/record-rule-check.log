@@ -1,0 +1,4 @@
+trajectory rows: 50  outcomes: {'—': 10, '成功': 28, '部分完成': 5, '失败': 6, '未采集': 1}
+decision rows: 10  lesson rows: 8  summary bullets: 6
+ok
+exit=0

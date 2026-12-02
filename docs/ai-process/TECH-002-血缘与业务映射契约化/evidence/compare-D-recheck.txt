@@ -1,0 +1,32 @@
+契约 SVC-118：2 条语句，8 条映射，8 条行范围
+  src/main/resources/mapper/OrderReconcileMapper.xml#selectReconcileRows（对账导出明细，每行一个订单）：order_item、orders、payment，输出 5 列
+  src/main/resources/mapper/OrderReconcileMapper.xml#selectDailyTotals（按渠道汇总订单数和结算金额）：orders、payment，输出 3 列
+
+完整性清单
+[PASS]  1. 契约声明的语句都已存在
+[PASS]  2. 语句都能解析
+[PASS]  3. 需求字段都有映射或 KNOWN_GAP
+        需求字段 5 个，映射 8 条，KNOWN_GAP 8 个
+[PASS]  4. 每条映射的目标都是实际输出列
+[PASS]  5. 每条映射声明的来源都被该输出用到
+[PASS]  6. 输出用到的来源都已声明
+[PASS]  7. 没有无法解析的引用，或已标 KNOWN_GAP
+[PASS]  8. 实际输出列都有映射或 KNOWN_GAP
+[PASS]  9. 语句引用的表都已声明
+[PASS] 10. 行范围与关联条件已声明，且与 SQL 一致
+[PASS] 11. 每条映射都有业务口径和转换规则，或已标 KNOWN_GAP
+[PASS] 12. 每条映射都有验证证据，或已标 KNOWN_GAP
+[PASS] 13. 改动的 SQL 文件都在契约范围内
+[PASS] 14. 每个 KNOWN_GAP 都对应一项未完成的事
+
+KNOWN_GAP（已声明，核对通过）
+  - UNRESOLVED_INCLUDE:com.example.orders.common.CommonMapper.auditScope：片段在 orders-common 模块的 CommonMapper 里，不在本仓库，内容未知 ｜ 影响：汇总查询的完整行范围无法核对 ｜ 负责人：任务负责人
+  - evidence:order_no：没有覆盖该列的测试记录，也没有在库上执行这条 SQL 的记录（ReconcileIT 未执行） ｜ 影响：订单号取数未验证 ｜ 负责人：任务负责人
+  - evidence:settle_amount：没有覆盖该列的测试记录，也没有在库上执行这条 SQL 的记录（ReconcileIT 未执行） ｜ 影响：结算金额的计算和两位小数未验证 ｜ 负责人：任务负责人
+  - evidence:channel_name：没有覆盖该列的测试记录，也没有在库上执行这条 SQL 的记录（ReconcileIT 未执行）；明细和汇总两条语句共用此缺口 ｜ 影响：渠道名称取数和 UNKNOWN 兜底未验证 ｜ 负责人：任务负责人
+  - evidence:item_qty：没有覆盖该列的测试记录，也没有在库上执行这条 SQL 的记录（ReconcileIT 未执行） ｜ 影响：件数合计和无明细时为 0 未验证 ｜ 负责人：任务负责人
+  - evidence:paid_at：没有覆盖该列的测试记录，也没有在库上执行这条 SQL 的记录（ReconcileIT 未执行） ｜ 影响：支付时间取数未验证 ｜ 负责人：任务负责人
+  - evidence:order_count：没有覆盖该列的测试记录，也没有在库上执行这条 SQL 的记录（ReconcileIT 未执行） ｜ 影响：按渠道去重计数未验证 ｜ 负责人：任务负责人
+  - evidence:settle_total：没有覆盖该列的测试记录，也没有在库上执行这条 SQL 的记录（ReconcileIT 未执行） ｜ 影响：结算金额合计未验证 ｜ 负责人：任务负责人
+
+结论：通过（退出码 0）

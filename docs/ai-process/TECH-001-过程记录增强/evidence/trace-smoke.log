@@ -1,0 +1,94 @@
+# trace_log.py end-to-end run
+# python Python 3.14.6 on MINGW64_NT-10.0-26300
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py init /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例 --id REQ-001 --title 示例任务
+started trace at C:/Users/<user>/AppData/Local/Temp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例/trace.ndjson (base commit 46b707acaf910816f636a37013f13c9fabf6a830)
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py append /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例 --type exec --span 验证 --summary python -m unittest discover -s tests -v（修复前） --outcome fail --error 4/7 失败：2.675 -> 2.67 --evidence evidence/unit-before.log
+{"actor":"ai","error":"4/7 失败：2.675 -> 2.67","evidence":"evidence/unit-before.log","hash":"sha256:27c9541d4d704ae33b4913cf28fa2b6bea2fc50bc387518f89dbb136e5105fad","outcome":"fail","prev":"sha256:fd8c47c746b86dac3d9282e2f7822714faf5d3f0a11bcff926e602a70ad6a76a","seq":1,"span":"验证","summary":"python -m unittest discover -s tests -v（修复前）","ts":"2026-12-01T03:51:36.762+00:00","type":"exec"}
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py append /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例 --type decision --span 设计 --summary 入参按十进制字符串转换后用 ROUND_HALF_UP 量化 --data {"rejected": {"Decimal(float)": "保留二进制误差"}, "criteria": "FIN-4 要求 HALF UP", "confidence": "高", "by": "AI", "revisit": "入参类型改为 Decimal 时"}
+{"actor":"ai","data":{"by":"AI","confidence":"高","criteria":"FIN-4 要求 HALF UP","rejected":{"Decimal(float)":"保留二进制误差"},"revisit":"入参类型改为 Decimal 时"},"hash":"sha256:0bd8872b1f6ac4c480bfc45eb57a4debe8d193edb8d5ee5450a8c268d22d6d54","outcome":"ok","prev":"sha256:27c9541d4d704ae33b4913cf28fa2b6bea2fc50bc387518f89dbb136e5105fad","seq":2,"span":"设计","summary":"入参按十进制字符串转换后用 ROUND_HALF_UP 量化","ts":"2026-12-01T03:51:36.995+00:00","type":"decision"}
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py append /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例 --type exec --span 验证 --summary python -m unittest discover -s tests -v --outcome ok --evidence evidence/unit-after.log --ref #1
+{"actor":"ai","evidence":"evidence/unit-after.log","hash":"sha256:74699017d0df8e82bfc0eabfbe3210365d6e817a80d2f62a26f5fb9dfe073f1b","outcome":"ok","prev":"sha256:0bd8872b1f6ac4c480bfc45eb57a4debe8d193edb8d5ee5450a8c268d22d6d54","ref":"#1","seq":3,"span":"验证","summary":"python -m unittest discover -s tests -v","ts":"2026-12-01T03:51:37.270+00:00","type":"exec"}
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py append /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例 --type missing --span 验证 --summary Token 用量 --reason 运行环境未提供
+{"actor":"ai","hash":"sha256:c3343f4778ec1f2d5d876c3b480b97aa3a4f7ffff0f15aa2161edc6e157ef3cd","outcome":"missing","prev":"sha256:74699017d0df8e82bfc0eabfbe3210365d6e817a80d2f62a26f5fb9dfe073f1b","reason":"运行环境未提供","seq":4,"span":"验证","summary":"Token 用量","ts":"2026-12-01T03:51:37.518+00:00","type":"missing"}
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py append /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例 --type exec --span 验证 --summary 缺少 --error 的失败事件（应被拒绝） --outcome fail
+error: outcome=fail needs --error: what failed and why, in one line
+[exit 2]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py render /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例
+| # | 阶段 | 类型 | 动作 | 结果 | 备注（错误、原因、证据、关联） |
+|---|---|---|---|---|---|
+| 1 | 验证 | exec | python -m unittest discover -s tests -v（修复前） | 失败 | 4/7 失败：2.675 -> 2.67；证据：evidence/unit-before.log |
+| 2 | 设计 | decision | 入参按十进制字符串转换后用 ROUND_HALF_UP 量化 | — | 详见关键决策表 |
+| 3 | 验证 | exec | python -m unittest discover -s tests -v | 成功 | → #1；证据：evidence/unit-after.log |
+| 4 | 验证 | missing | Token 用量 | 未采集 | 运行环境未提供 |
+
+| # | 决策 | 备选与否决原因 | 依据 | 置信度 | 决策人 | 重估条件 |
+|---|---|---|---|---|---|---|
+| 2 | 入参按十进制字符串转换后用 ROUND_HALF_UP 量化 | Decimal(float)：保留二进制误差 | FIN-4 要求 HALF UP | 高 | AI | 入参类型改为 Decimal 时 |
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py summary /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例
+轨迹摘要：共 4 条事件，其中决策 1 条；成功 1，失败 1，部分完成 0，未执行 0，未采集 1
+## 需关注
+- [#1 验证 exec] python -m unittest discover -s tests -v（修复前） — 失败：4/7 失败：2.675 -> 2.67
+- [#4 验证 missing] Token 用量 — 未采集：运行环境未提供
+## 决策
+- [#2 设计 decision] 入参按十进制字符串转换后用 ROUND_HALF_UP 量化
+## 最近
+- [#3 验证 exec] python -m unittest discover -s tests -v — 成功
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py seal /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例
+warning: git may convert line endings in this directory and the sealed hashes cover raw bytes; add `docs/ai-process/REQ-001-示例/** -text` to .gitattributes before committing the capsule
+sealed 3 files, 4 events, trace head sha256:c3343f4778ec1f2d5d876c3b480b97aa3a4f7ffff0f15aa2161edc6e157ef3cd
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py verify /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例
+OK: chain intact, 3 sealed files unchanged
+[exit 0]
+
+# tamper with sealed evidence, then verify again
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py verify /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例
+changed file: evidence/unit-before.log
+[exit 1]
+
+# restore the evidence file, then verify again
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py verify /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例
+OK: chain intact, 3 sealed files unchanged
+[exit 0]
+
+# seal again inside a git repository: warn while git may convert line endings, stay silent once .gitattributes exempts the directory
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py seal /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例 --update
+warning: git may convert line endings in this directory and the sealed hashes cover raw bytes; add `docs/ai-process/REQ-001-示例/** -text` to .gitattributes before committing the capsule
+sealed 3 files, 4 events, trace head sha256:c3343f4778ec1f2d5d876c3b480b97aa3a4f7ffff0f15aa2161edc6e157ef3cd
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py seal /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例 --update
+sealed 3 files, 4 events, trace head sha256:c3343f4778ec1f2d5d876c3b480b97aa3a4f7ffff0f15aa2161edc6e157ef3cd
+[exit 0]
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py verify /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例
+OK: chain intact, 3 sealed files unchanged
+[exit 0]
+
+# drop the last line of the trace (tail truncation), then verify
+
+$ D:/Code/ai-development-docs/scripts/trace_log.py verify /tmp/tmp.oNDkO65Qun/docs/ai-process/REQ-001-示例
+trace changed after sealing: seal again with --update once the capsule is final
+changed file: trace.ndjson
+[exit 1]
+trace head in manifest: sha256:c3343f4778ec1f2d5d876c3b480b97aa3a4f7ffff0f15aa2161edc6e157ef3cd

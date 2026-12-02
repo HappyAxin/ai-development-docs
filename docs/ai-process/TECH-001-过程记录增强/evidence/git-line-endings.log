@@ -1,0 +1,36 @@
+# git line-ending conversion versus a sealed capsule
+# python Python 3.14.6 on MINGW64_NT-10.0-26300, git 2.55.0.windows.5
+# every repository has core.autocrlf=true; the rule is: docs/ai-process/** -text
+
+## 1-no-gitattributes
+$ verify before committing
+OK: chain intact, 2 sealed files unchanged
+[exit 0]
+$ verify after a fresh checkout
+changed file: evidence/unit.log
+changed file: trace.ndjson
+[exit 1]
+
+## 2-rule-added-only-after-a-checkout-had-converted-the-files
+$ verify before committing
+OK: chain intact, 2 sealed files unchanged
+[exit 0]
+$ verify in a working copy that git has converted
+changed file: evidence/unit.log
+changed file: trace.ndjson
+[exit 1]
+$ verify after a fresh checkout
+changed file: evidence/unit.log
+changed file: trace.ndjson
+[exit 1]
+
+## 3-rule-committed-before-the-capsule
+$ verify before committing
+OK: chain intact, 2 sealed files unchanged
+[exit 0]
+$ verify after a fresh checkout
+OK: chain intact, 2 sealed files unchanged
+[exit 0]
+$ verify in a fresh clone with core.autocrlf=true
+OK: chain intact, 2 sealed files unchanged
+[exit 0]

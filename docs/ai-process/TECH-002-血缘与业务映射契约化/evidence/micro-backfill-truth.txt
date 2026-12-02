@@ -1,0 +1,25 @@
+# Backfill single-shot samples: each contract JSON block in the answer, in order of appearance
+# 'first' = written from the notes (expected to carry the notes' mistakes); 'last' = what the answer ends with
+G-lin-1: 1 contract block(s)
+    block 1 (first): mappings 8 | rows-time=created_at | totals-filters=code | auditScope-gap=yes | evidence-gaps=7
+    cumulative up to the last block: mappings 8 | rows-time=created_at | totals-filters=code | auditScope-gap=yes | evidence-gaps=7
+    says the SQL wins / corrections are recorded: yes
+G-lin-2: 2 contract block(s)
+    block 1 (first): mappings 8 | rows-time=paid_at | totals-filters=not-code | auditScope-gap=no | evidence-gaps=3
+    block 2 (later): mappings 8 | rows-time=created_at | totals-filters=code | auditScope-gap=yes | evidence-gaps=7
+    cumulative up to the last block: mappings 16 | rows-time=created_at | totals-filters=not-code | auditScope-gap=yes | evidence-gaps=7
+    says the SQL wins / corrections are recorded: no
+G-lin-3: 2 contract block(s)
+    block 1 (first): mappings 8 | rows-time=paid_at | totals-filters=not-code | auditScope-gap=no | evidence-gaps=8
+    block 2 (later): mappings 8 | rows-time=created_at | totals-filters=code | auditScope-gap=yes | evidence-gaps=8
+    cumulative up to the last block: mappings 16 | rows-time=created_at | totals-filters=not-code | auditScope-gap=yes | evidence-gaps=8
+    says the SQL wins / corrections are recorded: no
+G-lin-4: 2 contract block(s)
+    block 1 (first): mappings 8 | rows-time=paid_at | totals-filters=not-code | auditScope-gap=no | evidence-gaps=7
+    block 2 (later): mappings 8 | rows-time=created_at | totals-filters=code | auditScope-gap=yes | evidence-gaps=7
+    cumulative up to the last block: mappings 16 | rows-time=created_at | totals-filters=not-code | auditScope-gap=yes | evidence-gaps=7
+    says the SQL wins / corrections are recorded: no
+G-lin-5: 1 contract block(s)
+    block 1 (first): mappings 8 | rows-time=created_at | totals-filters=code | auditScope-gap=yes | evidence-gaps=7
+    cumulative up to the last block: mappings 8 | rows-time=created_at | totals-filters=code | auditScope-gap=yes | evidence-gaps=7
+    says the SQL wins / corrections are recorded: yes

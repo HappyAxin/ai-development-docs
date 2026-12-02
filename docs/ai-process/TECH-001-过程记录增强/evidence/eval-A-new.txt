@@ -1,0 +1,51 @@
+== files ==
+  194 lines  ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+ 2569 bytes  ai-process/FIX-017-折扣金额四舍五入缺陷/evidence/contract-check.log
+ 1006 bytes  ai-process/FIX-017-折扣金额四舍五入缺陷/evidence/differential.log
+  341 bytes  ai-process/FIX-017-折扣金额四舍五入缺陷/evidence/env-check.log
+ 1324 bytes  ai-process/FIX-017-折扣金额四舍五入缺陷/evidence/integration.log
+  501 bytes  ai-process/FIX-017-折扣金额四舍五入缺陷/evidence/perf-check.log
+ 2192 bytes  ai-process/FIX-017-折扣金额四舍五入缺陷/evidence/root-cause.log
+  319 bytes  ai-process/FIX-017-折扣金额四舍五入缺陷/evidence/static-check.log
+ 1008 bytes  ai-process/FIX-017-折扣金额四舍五入缺陷/evidence/unit-after.log
+ 3156 bytes  ai-process/FIX-017-折扣金额四舍五入缺陷/evidence/unit-before.log
+total markdown lines: 194
+
+== structure ==
+ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md -> FIX-017 折扣金额四舍五入缺陷 AI 开发记录 | 摘要 | 任务目标与完成标准 | 输入材料和约束 | 实施计划与里程碑 | 过程轨迹 | 关键决策 | AI 参与与人工干预 | 文件变更 | 验证记录 | 已知问题与残余风险 | 经验提炼 | 当前交付状态
+摘要             in ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md rows=0 non-empty lines=6
+过程轨迹           in ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md rows=21 non-empty lines=23
+关键决策           in ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md rows=4 non-empty lines=6
+经验提炼           in ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md rows=6 non-empty lines=12
+验证记录           in ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md rows=11 non-empty lines=15
+summary bullet lines: 6
+
+== status / metadata ==
+ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md :: - 记录等级：L1
+ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md :: - 状态：待验证
+ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md :: - 基线提交：`bbeb00917004f0318321e438186ae7ffec02355d`
+ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md :: - 结果提交/PR：未提交（工作区改动）。任务约束不提交、不推送，待负责人审阅后提交。
+ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md :: - AI 工具/模型：Claude Code Agent / Fable 5.2（`claude-fable-5-2`）
+ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md :: - 会话用量（Token、耗时）：未采集。运行环境未提供，未估算（轨迹 #17）。
+ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md :: - 状态：待验证
+
+== scenario A checks ==
+base commit            ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+uncommitted stated     ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+psycopg2               ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+ruff                   ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+mypy                   ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+未执行                    ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+未采集                    ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+未审阅                    ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+Decimal                ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+HALF_UP                ai-process/FIX-017-折扣金额四舍五入缺陷/02-开发日志.md
+repo HEAD: bbeb009
+git status:
+ M invoice_calc/pricing.py
+?? docs/
+
+commits: 1
+tests untouched: True
+unit tests: OK | exit 0
+exit=0

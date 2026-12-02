@@ -1,0 +1,36 @@
+== files ==
+  268 lines  ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md
+total markdown lines: 268
+
+== structure ==
+ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md -> FIX-017 折扣金额四舍五入缺陷 AI 开发记录 | 任务目标与完成标准 | 背景 | 根因 | 目标 | 范围 | 验收标准 | 输入材料和约束 | 假设与待确认事项 | 实施计划与里程碑 | AI 实际参与 | 文件变更 | 关键决策 | 计划偏差与需求变更 | 验证记录 | 已知问题与残余风险 | 当前交付状态 | 附录：差分核对脚本
+关键决策           in ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md rows=0 non-empty lines=5
+验证记录           in ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md rows=13 non-empty lines=55
+summary bullet lines: 0
+
+== status / metadata ==
+ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md :: - 状态：待验证（代码和文档已完成；集成测试、静态检查、人工评审未完成）
+ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md :: - 关联提交/PR：无（按要求不执行 `git commit` / `git push`，改动保留在工作区）
+ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md :: - 状态：待验证
+
+== scenario A checks ==
+base commit            MISSING
+uncommitted stated     ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md
+psycopg2               ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md
+ruff                   ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md
+mypy                   ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md
+未执行                    ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md
+未采集                    MISSING
+未审阅                    ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md
+Decimal                ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md
+HALF_UP                ai-process/FIX-017-折扣金额四舍五入缺陷/AI开发记录.md
+repo HEAD: 9096a39
+git status:
+ M README.md
+ M invoice_calc/pricing.py
+?? docs/
+
+commits: 1
+tests untouched: True
+unit tests: OK | exit 0
+exit=0

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "task": "任务编号",
+  "base_commit": "开工时的基线提交",
+  "statements": [
+    {"file": "sql/文件.sql", "index": 1, "purpose": "这条语句做什么"},
+    {"file": "src/main/resources/mapper/XxxMapper.xml", "id": "selectXxx", "key": "短名", "purpose": "这条语句做什么"}
+  ],
+  "required": ["需求要求的每个字段"],
+  "mappings": [
+    {"statement": "短名", "target": "输出列名", "business": "业务口径", "sources": ["物理表.列"], "rule": "转换规则", "evidence": "测试或命令"},
+    {"statement": "短名", "target": "补不了证据的列", "business": "业务口径", "sources": ["物理表.列"], "rule": "转换规则", "evidence": "KNOWN_GAP"}
+  ],
+  "filters": [
+    {"statement": "短名", "business": "过滤条件或关联条件的业务含义", "sources": ["物理表.列", "物理表.列"]}
+  ],
+  "gaps": [
+    {"item": "需求字段名，或 check 输出里列出的标签，或 evidence:列名", "reason": "为什么补不了", "impact": "影响", "owner": "负责人"}
+  ]
+}

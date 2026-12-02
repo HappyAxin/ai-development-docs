@@ -1,0 +1,24 @@
+契约 REQ-402：1 条语句，11 条映射，6 条行范围
+  sql/monthly_order_export.sql#1（月度订单导出）：customer、customer_level、order_item、orders，输出 11 列
+
+完整性清单
+[PASS]  1. 契约声明的语句都已存在
+[PASS]  2. 语句都能解析
+[PASS]  3. 需求字段都有映射或 KNOWN_GAP
+        需求字段 5 个，映射 11 条，KNOWN_GAP 1 个
+[PASS]  4. 每条映射的目标都是实际输出列
+[PASS]  5. 每条映射声明的来源都被该输出用到
+[PASS]  6. 输出用到的来源都已声明
+[PASS]  7. 没有无法解析的引用，或已标 KNOWN_GAP
+[PASS]  8. 实际输出列都有映射或 KNOWN_GAP
+[PASS]  9. 语句引用的表都已声明
+[PASS] 10. 行范围与关联条件已声明，且与 SQL 一致
+[PASS] 11. 每条映射都有业务口径和转换规则，或已标 KNOWN_GAP
+[PASS] 12. 每条映射都有验证证据，或已标 KNOWN_GAP
+[PASS] 13. 改动的 SQL 文件都在契约范围内
+[PASS] 14. 每个 KNOWN_GAP 都对应一项未完成的事
+
+KNOWN_GAP（已声明，核对通过）
+  - sales_owner_name：CRM 库视图 crm.v_sales_owner 不在本仓库：没有表结构，测试用的内存库也没有它，与客户的关联键未知 ｜ 影响：导出里暂时没有客户经理列 ｜ 负责人：负责人
+
+结论：通过（退出码 0）

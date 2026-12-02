@@ -1,0 +1,47 @@
+test_appending_to_a_broken_trace_is_refused (scripts.test_trace_log.AppendTests.test_appending_to_a_broken_trace_is_refused) ... ok
+test_chinese_outcome_words_are_normalised (scripts.test_trace_log.AppendTests.test_chinese_outcome_words_are_normalised) ... ok
+test_decision_must_name_what_it_rejected (scripts.test_trace_log.AppendTests.test_decision_must_name_what_it_rejected) ... ok
+test_each_event_links_to_the_hash_of_the_previous_one (scripts.test_trace_log.AppendTests.test_each_event_links_to_the_hash_of_the_previous_one) ... ok
+test_failed_event_must_carry_an_error (scripts.test_trace_log.AppendTests.test_failed_event_must_carry_an_error) ... ok
+test_first_append_starts_the_trace_automatically (scripts.test_trace_log.AppendTests.test_first_append_starts_the_trace_automatically) ... ok
+test_flags_override_the_stdin_json (scripts.test_trace_log.AppendTests.test_flags_override_the_stdin_json) ... ok
+test_full_event_can_arrive_as_json_on_stdin (scripts.test_trace_log.AppendTests.test_full_event_can_arrive_as_json_on_stdin) ... ok
+test_human_override_defaults_to_a_human_actor (scripts.test_trace_log.AppendTests.test_human_override_defaults_to_a_human_actor) ... ok
+test_line_breaks_in_free_text_are_collapsed (scripts.test_trace_log.AppendTests.test_line_breaks_in_free_text_are_collapsed) ... ok
+test_losing_the_tail_of_a_trace_is_invisible_to_the_chain (scripts.test_trace_log.AppendTests.test_losing_the_tail_of_a_trace_is_invisible_to_the_chain)
+A chain proves its lines belong together, not that they are all still there. ... ok
+test_optional_reference_fields_are_kept (scripts.test_trace_log.AppendTests.test_optional_reference_fields_are_kept) ... ok
+test_outcome_is_required (scripts.test_trace_log.AppendTests.test_outcome_is_required) ... ok
+test_overlong_summary_is_rejected (scripts.test_trace_log.AppendTests.test_overlong_summary_is_rejected) ... ok
+test_skipped_and_missing_events_must_carry_a_reason (scripts.test_trace_log.AppendTests.test_skipped_and_missing_events_must_carry_a_reason) ... ok
+test_span_is_required (scripts.test_trace_log.AppendTests.test_span_is_required) ... ok
+test_unknown_outcome_is_rejected (scripts.test_trace_log.AppendTests.test_unknown_outcome_is_rejected) ... ok
+test_unknown_type_is_rejected_and_lists_the_valid_ones (scripts.test_trace_log.AppendTests.test_unknown_type_is_rejected_and_lists_the_valid_ones) ... ok
+test_script_runs_as_a_program (scripts.test_trace_log.CliTests.test_script_runs_as_a_program) ... ok
+test_seal_is_quiet_once_the_directory_is_exempt_from_conversion (scripts.test_trace_log.GitLinkTests.test_seal_is_quiet_once_the_directory_is_exempt_from_conversion) ... ok
+test_seal_warns_when_git_may_convert_line_endings (scripts.test_trace_log.GitLinkTests.test_seal_warns_when_git_may_convert_line_endings)
+Sealed hashes cover raw bytes, so a checkout that rewrites line endings would break them. ... ok
+test_trace_remembers_the_commit_it_started_from (scripts.test_trace_log.GitLinkTests.test_trace_remembers_the_commit_it_started_from) ... ok
+test_decision_table_fills_every_column_from_the_event_data (scripts.test_trace_log.RenderAndSummaryTests.test_decision_table_fills_every_column_from_the_event_data) ... ok
+test_render_prints_the_trajectory_table_then_the_decision_table (scripts.test_trace_log.RenderAndSummaryTests.test_render_prints_the_trajectory_table_then_the_decision_table) ... ok
+test_render_skips_the_decision_table_when_there_is_no_decision (scripts.test_trace_log.RenderAndSummaryTests.test_render_skips_the_decision_table_when_there_is_no_decision) ... ok
+test_rendered_tables_match_the_template_headers (scripts.test_trace_log.RenderAndSummaryTests.test_rendered_tables_match_the_template_headers)
+The L1 template and `render` must produce the same two tables, so L2 output drops straight in. ... ok
+test_summary_leads_with_failures_and_stays_within_the_cap (scripts.test_trace_log.RenderAndSummaryTests.test_summary_leads_with_failures_and_stays_within_the_cap) ... ok
+test_summary_of_a_short_trace_is_not_cut (scripts.test_trace_log.RenderAndSummaryTests.test_summary_of_a_short_trace_is_not_cut) ... ok
+test_resealing_needs_an_explicit_update (scripts.test_trace_log.SealTests.test_resealing_needs_an_explicit_update) ... ok
+test_seal_records_every_file_and_the_trace_head (scripts.test_trace_log.SealTests.test_seal_records_every_file_and_the_trace_head) ... ok
+test_seal_refuses_a_broken_chain_and_writes_nothing (scripts.test_trace_log.SealTests.test_seal_refuses_a_broken_chain_and_writes_nothing) ... ok
+test_verify_after_sealing_reports_a_trace_that_kept_growing (scripts.test_trace_log.SealTests.test_verify_after_sealing_reports_a_trace_that_kept_growing) ... ok
+test_verify_detects_a_changed_evidence_file (scripts.test_trace_log.SealTests.test_verify_detects_a_changed_evidence_file) ... ok
+test_verify_detects_a_file_added_after_sealing (scripts.test_trace_log.SealTests.test_verify_detects_a_file_added_after_sealing) ... ok
+test_verify_passes_on_an_untouched_trace (scripts.test_trace_log.VerifyTests.test_verify_passes_on_an_untouched_trace) ... ok
+test_verify_reports_a_removed_event (scripts.test_trace_log.VerifyTests.test_verify_reports_a_removed_event) ... ok
+test_verify_reports_an_edited_event (scripts.test_trace_log.VerifyTests.test_verify_reports_an_edited_event) ... ok
+test_verify_without_a_trace_is_a_usage_error (scripts.test_trace_log.VerifyTests.test_verify_without_a_trace_is_a_usage_error) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 2.900s
+
+OK
+exit=0
